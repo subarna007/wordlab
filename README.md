@@ -1,6 +1,6 @@
 # Wordlab
 
-A five-letter word game with a live **information-theory AI**. Play the daily word, play unlimited words, or hand the board to the AI and watch it reason through the puzzle with entropy.
+A five-letter word game with a live **information-theory AI**. Play the daily word, play unlimited words, race the AI in Blitz, or hand the board to the AI and watch it reason through the puzzle with entropy.
 
 It runs entirely in the browser: no server, no account, no tracking. It installs on a phone as a home-screen app and works offline.
 
@@ -8,6 +8,7 @@ It runs entirely in the browser: no server, no account, no tracking. It installs
 
 - **Daily**: one word per day, the same for everyone. Progress resumes if you close the app.
 - **Unlimited**: a new random word whenever you like.
+- **Blitz**: you and the AI race through the same words against the clock (1, 2 or 3 minutes). Solving a word in 1 guess scores 6 points, down to 1 point in 6. Pick the AI's level (Easy, Medium, Hard, Insane). The AI's mini board shows only its colours, never its letters, and there are no hints. Your record against each level and your best score are saved, and every word goes into your notebook.
 - **AI solves**: the solver plays a random word or one you choose. For every step it shows its top picks, the expected information of each, the spread of possible colour patterns, and how many bits it actually earned.
 
 **Vocabulary builder**: a card under the board shows what your latest word means. Tap any guessed row for its full definition, with part of speech and an example. Every word you play, and every answer, is saved to a searchable **word notebook** you can copy out to study. Definitions cover 7,026 words, including all 2,309 answers.
